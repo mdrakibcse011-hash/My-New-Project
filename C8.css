@@ -1,0 +1,12 @@
+.main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.jen{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+img{
+    width: 150px;
+    height: 150px;
+}

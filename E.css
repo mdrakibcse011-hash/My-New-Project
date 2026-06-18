@@ -1,0 +1,56 @@
+.main{
+    display: grid;
+    grid-template-columns: 2fr  1fr  1fr  1fr  1fr;
+}
+.b{
+ border: 2px solid red;
+    height: 30px;
+    width: 50px;
+    background-color: blueviolet;
+}
+.c{
+ border: 2px solid red;
+    height: 30px;
+    width: 50px;
+    background-color: rgb(43, 70, 226);
+}
+.d{
+ border: 2px solid rgb(255, 0, 0);
+    height: 30px;
+    width: 50px;
+    background-color: blueviolet;
+}
+.e{
+ border: 2px solid red;
+    height: 30px;
+    width: 50px;
+    background-color: blueviolet;
+}
+.b:hover{
+ border: 2px solid rgb(153, 0, 255);
+    height: 30px;
+    width: 50px;
+    background-color: rgb(226, 43, 43);
+}
+.c:hover{
+ border: 2px solid rgb(38, 0, 255);
+    height: 30px;
+    width: 50px;
+    background-color: rgb(177, 26, 26);
+}
+.d:hover{
+ border: 2px solid rgb(0, 47, 255);
+    height: 30px;
+    width: 50px;
+    background-color: rgb(226, 43, 43);
+}
+.e :hover{
+ border: 2px solid rgb(0, 26, 255);
+    height: 30px;
+    width: 50px;
+    background-color: rgb(226, 43, 43);
+}
+.jen{
+    display: grid;
+    grid-template-columns: 1fr  1fr ; 
+}
